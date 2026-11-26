@@ -107,6 +107,7 @@ terminate(normal, _State) ->
 
 %% @private
 code_change(_OldVsn, State, _Extra) ->
+  io:format("( ͡° ͜ʖ ͡°)_/¯ erlgame_db just hot-upgraded itself~n"),
   {ok, State}.
 
 %%%===================================================================
