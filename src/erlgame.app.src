@@ -1,6 +1,6 @@
 {application, erlgame,
  [{description, "Erlang Game"},
-  {vsn, "3.1.1"},
+  {vsn, "3.1.2"},
   {registered, []},
   {mod, {erlgame_app, []}},
   {applications,
